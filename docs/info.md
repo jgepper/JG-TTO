@@ -9,7 +9,7 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+A clock signal or step input are combined with Input 0 to an AND gate to set Output 7 as High.
 
 ## How to test
 
